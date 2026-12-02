@@ -10,3 +10,7 @@ kick/.config/nvim/lua/plugins/lsp/code_companion.lua
 kitty/.config/kitty/remote-control.conf
 karabiner/.config/karabiner/automatic_backups/
 karabiner/.config/karabiner/*.bak-*
+fish/.config/fish/fish_variables
+fish/.config/fish/completions/uv.fish
+btop/.config/btop/btop.log
+*.bak
