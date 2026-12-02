@@ -3,6 +3,9 @@
 
 set synctex true
 
+# copy mouse selections to the system clipboard (Cmd-V), not X primary
+set selection-clipboard clipboard
+
 # Open document in fit-width mode by default
 set adjust-open "best-fit"
 
@@ -13,7 +16,6 @@ set pages-per-row 1
 set scroll-page-aware "true"
 #set smooth-scroll "true"
 set scroll-full-overlap 0.01
-set scroll-step 100
 
 #zoom settings
 set zoom-min 10
@@ -40,6 +42,8 @@ set notification-warning-fg "#151515" #00
 
 set highlight-color "rgba(154, 144, 255, 0.10)"
 set highlight-active-color "rgba(166, 144, 255, 0.34)"
+# link-hint numbers (f); default is translucent black, invisible on dark bg
+set highlight-fg "#9A90FF"
 
 set completion-highlight-fg "#151515" #02
 set completion-highlight-bg "#9A90FF" #0C
@@ -58,11 +62,9 @@ set recolor-keephue "true"
 
 
 set render-loading "false"
-set scroll-step 50
-unmap f
-map f toggle_fullscreen
-map [fullscreen] f toggle_fullscreen
+set scroll-step 1
 map = zoom in
+map + zoom in
 map - zoom out
 # emulates smooth scrolling
 # map j feedkeys "<C-Down>"
