@@ -25,6 +25,10 @@ return {
         tex = { 'tex-fmt' },
         -- markdown = { 'prettier' },
       },
+      formatters = {
+        -- tex-fmt finds tex-fmt.toml relative to its cwd, so run it from the project root
+        ['tex-fmt'] = { cwd = require('conform.util').root_file({ 'tex-fmt.toml' }) },
+      },
     }
     return opts
   end,

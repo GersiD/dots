@@ -32,7 +32,8 @@ return {
       fzflua = true,
     }
 
-    -- languages handled by another highlighter (vimtex owns latex)
+    -- languages handled by another highlighter. Not latex: vimtex's regex highlighting redraws the whole
+    -- screen on every edit inside math
     local ignore_lang = {}
 
     vim.api.nvim_create_autocmd('FileType', {

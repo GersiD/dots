@@ -144,8 +144,9 @@ return {
         nmap('gt', function()
           require('fzf-lua').lsp_typedefs({ reuse_win = true })
         end, 'Type Definitions')
-        -- Only map 'gd' if definitionProvider is supported
-        if client:supports_method('textDocument/definition') then
+        -- Only map 'gd' if definitionProvider is supported, and keep a filetype's own gd
+        local buffer_has_gd = vim.fn.maparg('gd', 'n', false, true).buffer == 1
+        if client:supports_method('textDocument/definition') and not buffer_has_gd then
           nmap('gd', function()
             require('fzf-lua').lsp_definitions({ reuse_win = true })
           end, 'Definitions')

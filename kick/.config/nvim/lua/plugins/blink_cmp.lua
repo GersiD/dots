@@ -240,7 +240,7 @@ return {
             -- accept the first snippet available
             for _, item in ipairs(cmp.get_items()) do
               if item.kind == 15 then
-                return cmp.select_accept_and_enter()
+                return cmp.select_and_accept()
               end
               cmp.select_next()
             end

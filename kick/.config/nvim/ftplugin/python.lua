@@ -14,7 +14,7 @@ vim.keymap.set('n', '<leader>3', function()
   vim.cmd('w')
   local cmd = 'python -i ' .. vim.fn.expand('%')
   if jit.os ~= 'Windows' then
-    cmd = 'time python3 -i ' .. vim.fn.expand('%')
+    cmd = 'uv run python -i ' .. vim.fn.expand('%')
   end
   vim.cmd('terminal ' .. cmd)
 end, { desc = 'Run Python REPL', buffer = true })
